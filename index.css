@@ -1,0 +1,155 @@
+/* Style général */
+body {
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+background-color: #f0f2f5;
+color: #333;
+margin: 0;
+padding: 0;
+line-height: 1.6;
+}
+
+/* Header */
+header {
+background: linear-gradient(90deg, #2c3e50, #1abc9c);
+color: white;
+text-align: center;
+padding: 2.5rem 1rem;
+box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+header h1 {
+font-size: 2.5rem;
+margin-bottom: 0.3rem;
+}
+header p {
+font-size: 1.1rem;
+font-weight: 400;
+}
+
+/* Navigation */
+nav {
+background-color: #34495e;
+}
+nav ul {
+list-style: none;
+display: flex;
+flex-wrap: wrap;
+justify-content: center;
+margin: 0;
+padding: 0;
+}
+nav li { margin: 0; }
+nav a {
+display: block;
+padding: 1rem 1.5rem;
+color: white;
+text-decoration: none;
+font-weight: 500;
+transition: all 0.3s ease;
+}
+nav a:hover {
+background-color: #16a085;
+color: white;
+}
+
+/* Main */
+main {
+max-width: 1200px;
+margin: 2rem auto;
+padding: 0 1rem;
+}
+
+/* Section titles */
+section h2 {
+text-align: center;
+color: #2c3e50;
+margin-bottom: 1.5rem;
+border-bottom: 3px solid #1abc9c;
+display: inline-block;
+padding-bottom: 0.3rem;
+}
+
+/* Grid system */
+.grid {
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+gap: 1rem;
+}
+
+/* Cards */
+.card {
+background-color: white;
+padding: 1.5rem;
+border-radius: 12px;
+box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+transform: translateY(-5px);
+box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+.card h3 {
+margin-bottom: 1rem;
+color: #16a085;
+}
+
+/* Radio-style links */
+.radio-link {
+display: block;
+margin-bottom: 0.8rem;
+padding: 0.6rem 1rem;
+border: 1px solid #ddd;
+border-radius: 8px;
+cursor: pointer;
+transition: all 0.3s ease;
+background-color: #f7f9f9;
+}
+.radio-link:hover {
+border-color: #1abc9c;
+background-color: #e0f7f1;
+}
+.radio-link a {
+text-decoration: none;
+color: #2c3e50;
+font-weight: 500;
+}
+
+/* Note summary */
+.note-summary {
+margin-top: 0.8rem;
+font-size: 0.95rem;
+color: #555;
+padding: 0.8rem 1rem;
+background-color: #eafaf1;
+border-left: 4px solid #1abc9c;
+border-radius: 6px;
+}
+
+/* Buttons (si besoin futur) */
+.btn {
+display: inline-block;
+background-color: #1abc9c;
+color: white;
+padding: 0.5rem 1.2rem;
+margin: 0.2rem;
+border-radius: 6px;
+text-decoration: none;
+font-weight: 500;
+transition: background 0.3s ease;
+}
+.btn:hover { background-color: #16a085; }
+
+/* Footer */
+footer {
+background-color: #2c3e50;
+color: white;
+text-align: center;
+padding: 1.8rem 1rem;
+margin-top: 2rem;
+font-size: 0.95rem;
+}
+
+/* Responsive */
+@media (max-width:768px) {
+nav ul { flex-direction: column; }
+header h1 { font-size: 2rem; }
+}
